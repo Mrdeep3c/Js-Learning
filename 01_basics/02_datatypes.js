@@ -27,3 +27,9 @@ console.log("Deepak"); console.log("Kumar");
 //this are example of bad readability
 
 // for study MDN and tc39.es documentations
+
+
+//typeof use to see the type of datatype
+console.log(typeof age)
+console.log(typeof null)
+console.log(typeof undefined)
