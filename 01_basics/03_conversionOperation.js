@@ -30,3 +30,22 @@ let booleanStatus = Boolean(status) // conversion of string in boolean
 
 console.log(booleanIsLoggedIn) // 0 -> false; 1 -> true
 console.log(booleanStatus) // "" -> false; "djfls" -> true
+
+
+// ***************************OPERATIONS******************************************
+
+let num1 = 1, num2 = 2
+
+console.log(num1 + num2);
+console.log(num1 - num2);
+console.log(num1 * num2);
+console.log(num1 ** num2); //power
+console.log(num1 / num2);
+console.log(num1 % num2);
+console.log(num1++);
+console.log(++num1);
+console.log(num1--);
+console.log(--num1);
+
+let str1 = "Hello", str2 = "Deep"
+console.log(str1 + str2) 
